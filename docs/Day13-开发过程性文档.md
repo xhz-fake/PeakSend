@@ -2,7 +2,7 @@
 
 > 用途：记录 Day13 容器化与一键启动阶段的真实推进过程、验证记录、量化数据与中间决策。
 >
-> 今天的主目标不是把所有工程化都做完，而是先把 `PeakSend` 从“本机手工拼环境”推进到“具备统一启动骨架和部署留痕”的第一步。
+> 今天的主目标是先把 `PeakSend` 从“本机手工拼环境”推进到“具备统一启动骨架和部署留痕”的第一步。
 
 ---
 
@@ -148,10 +148,10 @@
   - 本地继续走 [application-dev.yml](file:///D:/ProgramFiles/CodeProjects/PeakSend/peaksend-backend/sky-server/src/main/resources/application-dev.yml)
   - 容器环境新增 [application-docker.yml](file:///D:/ProgramFiles/CodeProjects/PeakSend/peaksend-backend/sky-server/src/main/resources/application-docker.yml)
 
-### 4.2 为什么采用“新增 docker profile”，而不是直接改 dev 配置
+### 4.2 为什么采用“新增 docker profile”
 
 - 直接改 `dev` 配置会破坏你当前本机开发环境
-- Day13 的目标是新增工程化能力，不是替换原有开发方式
+- Day13 的目标是新增工程化能力，原有开发方式继续保留
 - 分 profile 后，后面可以同时保留：
   - 本机联调态
   - 容器化运行态
@@ -159,8 +159,7 @@
 
 ### 4.3 当前实现边界
 
-- 今天的重点不是做“完美生产部署”
-- 而是先形成：
+- 今天的重点是先形成：
   - 可运行
   - 可验证
   - 可继续扩展

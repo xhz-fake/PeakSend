@@ -1,4 +1,4 @@
-# GitHub仓库初始化
+﻿# GitHub仓库初始化
 
 > **Workspace:** d:\ProgramFiles\CodeProjects\PeakSend
 
@@ -920,28 +920,50 @@
      at VM1354 WASubContext.js:1 
      at o (VM1354 WASubContext.js:1) 
      at Qe (VM1354 WASubContext.js:1)(env: Windows,mp,1.06.2504060; lib: 3.16.0) 
- 后端：2026-05-25 18:44:27.074 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ? 
- 2026-05-25 18:44:27.074 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==> Parameters: 65(Long) 
- 2026-05-25 18:44:27.077 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : <==      Total: 1 
- 2026-05-25 18:44:27.077 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?) 
- 2026-05-25 18:44:27.078 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 草鱼2斤(String), 4(Long), 65(Long), null, 重辣(String), 1(Integer), 68.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/b544d3ba-a1ae-4d20-a860-81cb5dec9e03.png(String),`  2026-05-25T18:44:27.077241600(LocalDateTime) 
- 2026-05-25 18:44:27.104 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1 
- 2026-05-25 18:44:27.124  INFO 23744 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTMwNjEsInVzZXJJZCI6NH0.fYrF5g80oeQpdltFFG-Am4zcK8A4vuHdSV0u9UX-jI4 
- 2026-05-25 18:44:27.128 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 18:44:27.128 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 18:44:27.129  INFO 23744 --- [nio-8080-exec-2] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTMwNjEsInVzZXJJZCI6NH0.fYrF5g80oeQpdltFFG-Am4zcK8A4vuHdSV0u9UX-jI4 
- 2026-05-25 18:44:27.131  INFO 23744 --- [nio-8080-exec-2] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=16 
- 2026-05-25 18:44:27.132 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2 
- 2026-05-25 18:44:27.135 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 18:44:27.136 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==> Parameters: 16(Long), 1(Integer) 
- 2026-05-25 18:44:27.140 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : <==      Total: 3 
- 2026-05-25 18:44:27.140 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:44:27.144 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 67(Long) 
- 2026-05-25 18:44:27.145 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 18:44:27.146 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:44:27.146 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 66(Long) 
- 2026-05-25 18:44:27.147 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 18:44:27.148 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
+ 后端：2026-05-25 18:44:27.074 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ?
+ 
+ 2026-05-25 18:44:27.074 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==> Parameters: 65(Long)
+ 
+ 2026-05-25 18:44:27.077 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : <==      Total: 1
+ 
+ 2026-05-25 18:44:27.077 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?)
+ 
+ 2026-05-25 18:44:27.078 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 草鱼2斤(String), 4(Long), 65(Long), null, 重辣(String), 1(Integer), 68.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/b544d3ba-a1ae-4d20-a860-81cb5dec9e03.png(String),`  2026-05-25T18:44:27.077241600(LocalDateTime)
+ 
+ 2026-05-25 18:44:27.104 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1
+ 
+ 2026-05-25 18:44:27.124  INFO 23744 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTMwNjEsInVzZXJJZCI6NH0.fYrF5g80oeQpdltFFG-Am4zcK8A4vuHdSV0u9UX-jI4
+ 
+ 2026-05-25 18:44:27.128 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 18:44:27.128 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 18:44:27.129  INFO 23744 --- [nio-8080-exec-2] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTMwNjEsInVzZXJJZCI6NH0.fYrF5g80oeQpdltFFG-Am4zcK8A4vuHdSV0u9UX-jI4
+ 
+ 2026-05-25 18:44:27.131  INFO 23744 --- [nio-8080-exec-2] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=16
+ 
+ 2026-05-25 18:44:27.132 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2
+ 
+ 2026-05-25 18:44:27.135 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 18:44:27.136 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==> Parameters: 16(Long), 1(Integer)
+ 
+ 2026-05-25 18:44:27.140 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : <==      Total: 3
+ 
+ 2026-05-25 18:44:27.140 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:44:27.144 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 67(Long)
+ 
+ 2026-05-25 18:44:27.145 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 18:44:27.146 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:44:27.146 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 66(Long)
+ 
+ 2026-05-25 18:44:27.147 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 18:44:27.148 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
  2026-05-25 18:44:27.148 DEBUG 23744 --- [nio-8080
 
 ## Assistant
@@ -1069,124 +1091,242 @@
 你回我一句 `直接收口 Day6`，我就开始给你做最终收尾。
 
 ## User
-你说的功能完全实现了，后端：2026-05-25 18:51:59.677  INFO 23744 --- [nio-8080-exec-5] com.sky.service.impl.UserServiceImpl     : 微信登录返回结果：{"session_key":"jrwoRB2zg7v2SNuyFGIrcw==","openid":"ocsV-14l6uQ_VeCRB1Q3H3_uIFz8"} 
- 2026-05-25 18:51:59.710 ERROR 23744 --- [nio-8080-exec-5] c.a.druid.pool.DruidAbstractDataSource   : discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, lastPacketReceivedIdleMillis : 444357 
- 2026-05-25 18:51:59.712 ERROR 23744 --- [nio-8080-exec-5] c.a.druid.pool.DruidAbstractDataSource   : discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, lastPacketReceivedIdleMillis : 446439 
- 2026-05-25 18:51:59.771 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.UserMapper.getByOpenid    : ==>  Preparing: select * from user where openid = ? 
- 2026-05-25 18:51:59.772 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.UserMapper.getByOpenid    : ==> Parameters: ocsV-14l6uQ_VeCRB1Q3H3_uIFz8(String) 
- 2026-05-25 18:51:59.781 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.UserMapper.getByOpenid    : <==      Total: 1 
- 2026-05-25 18:51:59.835  INFO 23744 --- [nio-8080-exec-7] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:51:59.850  INFO 23744 --- [nio-8080-exec-3] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:51:59.854  INFO 23744 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:51:59.930  INFO 23744 --- [nio-8080-exec-3] c.s.controller.user.CategoryController   : 用户端根据类型查询分类：null 
- 2026-05-25 18:51:59.932 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.CategoryMapper.list       : ==>  Preparing: select * from category WHERE status = ? order by sort asc, create_time desc 
- 2026-05-25 18:51:59.994 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 18:52:00.019 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 18:51:59.986 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.CategoryMapper.list       : ==> Parameters: 1(Integer) 
- 2026-05-25 18:52:00.053 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.CategoryMapper.list       : <==      Total: 11 
- 2026-05-25 18:52:00.158 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 18:52:00.365  INFO 23744 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:00.394  INFO 23744 --- [nio-8080-exec-9] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=16 
- 2026-05-25 18:52:00.452 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 18:52:00.534 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==> Parameters: 16(Long), 1(Integer) 
- 2026-05-25 18:52:00.536 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : <==      Total: 3 
- 2026-05-25 18:52:00.537 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:00.537 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 67(Long) 
- 2026-05-25 18:52:00.567 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 18:52:00.607 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:00.669 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 66(Long) 
- 2026-05-25 18:52:00.670 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 18:52:00.672 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:00.672 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 65(Long) 
- 2026-05-25 18:52:00.674 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 18:52:05.787  INFO 23744 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:05.788  INFO 23744 --- [io-8080-exec-10] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=24 
- 2026-05-25 18:52:05.791 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 18:52:05.792 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.DishMapper.list           : ==> Parameters: 24(Long), 1(Integer) 
- 2026-05-25 18:52:05.796 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.DishMapper.list           : <==      Total: 1 
- 2026-05-25 18:52:05.799 DEBUG 23744 --- [io-8080-exec-10] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:05.800 DEBUG 23744 --- [io-8080-exec-10] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 71(Long) 
- 2026-05-25 18:52:05.802 DEBUG 23744 --- [io-8080-exec-10] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2 
- 2026-05-25 18:52:20.553  INFO 23744 --- [nio-8080-exec-1] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:20.557  INFO 23744 --- [nio-8080-exec-1] c.s.c.user.ShoppingCartController        : 添加购物车：ShoppingCartDTO(dishId=71, setmealId=null, dishFlavor=大份,重辣) 
- 2026-05-25 18:52:20.557 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? and dish_flavor = ? order by create_time asc 
- 2026-05-25 18:52:20.563 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 71(Long), 大份,重辣(String) 
- 2026-05-25 18:52:20.564 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 0 
- 2026-05-25 18:52:20.565 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ? 
- 2026-05-25 18:52:20.566 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.getById        : ==> Parameters: 71(Long) 
- 2026-05-25 18:52:20.569 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.getById        : <==      Total: 1 
- 2026-05-25 18:52:20.569 DEBUG 23744 --- [nio-8080-exec-1] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?) 
- 2026-05-25 18:52:20.570 DEBUG 23744 --- [nio-8080-exec-1] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 测试菜-1(String), 4(Long), 71(Long), null, 大份,重辣(String), 1(Integer), 26.00(BigDecimal), http://localhost:8080/uploads/f756c50e-17fc-49f8-9265-a2f379b1e3fc.jpg(String), 2026-05-25T18:52:20.569435(LocalDateTime) 
- 2026-05-25 18:52:20.592 DEBUG 23744 --- [nio-8080-exec-1] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1 
- 2026-05-25 18:52:20.611  INFO 23744 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:20.612 DEBUG 23744 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 18:52:20.612  INFO 23744 --- [nio-8080-exec-4] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:20.613 DEBUG 23744 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 18:52:20.614  INFO 23744 --- [nio-8080-exec-4] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=24 
- 2026-05-25 18:52:20.615 DEBUG 23744 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2 
- 2026-05-25 18:52:20.619 DEBUG 23744 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 18:52:20.620 DEBUG 23744 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==> Parameters: 24(Long), 1(Integer) 
- 2026-05-25 18:52:20.621 DEBUG 23744 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : <==      Total: 1 
- 2026-05-25 18:52:20.622 DEBUG 23744 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:20.622 DEBUG 23744 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 71(Long) 
- 2026-05-25 18:52:20.624 DEBUG 23744 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2 
- 2026-05-25 18:52:23.285  INFO 23744 --- [nio-8080-exec-5] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:23.292  INFO 23744 --- [nio-8080-exec-5] c.s.c.user.ShoppingCartController        : 购物车减一：ShoppingCartDTO(dishId=null, setmealId=null, dishFlavor=null) 
- 2026-05-25 18:52:23.295 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 18:52:23.296 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 18:52:23.299 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2 
- 2026-05-25 18:52:23.300 DEBUG 23744 --- [nio-8080-exec-5] c.s.m.ShoppingCartMapper.deleteById      : ==>  Preparing: delete from shopping_cart where id = ? 
- 2026-05-25 18:52:23.300 DEBUG 23744 --- [nio-8080-exec-5] c.s.m.ShoppingCartMapper.deleteById      : ==> Parameters: 17(Long) 
- 2026-05-25 18:52:23.323 DEBUG 23744 --- [nio-8080-exec-5] c.s.m.ShoppingCartMapper.deleteById      : <==    Updates: 1 
- 2026-05-25 18:52:23.342  INFO 23744 --- [nio-8080-exec-7] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:23.345 DEBUG 23744 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 18:52:23.345 DEBUG 23744 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 18:52:23.345  INFO 23744 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:23.346 DEBUG 23744 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 18:52:23.347  INFO 23744 --- [nio-8080-exec-8] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=24 
- 2026-05-25 18:52:23.348 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 18:52:23.349 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.DishMapper.list           : ==> Parameters: 24(Long), 1(Integer) 
- 2026-05-25 18:52:23.350 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.DishMapper.list           : <==      Total: 1 
- 2026-05-25 18:52:23.350 DEBUG 23744 --- [nio-8080-exec-8] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:23.352 DEBUG 23744 --- [nio-8080-exec-8] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 71(Long) 
- 2026-05-25 18:52:23.353 DEBUG 23744 --- [nio-8080-exec-8] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2 
- 2026-05-25 18:52:27.921  INFO 23744 --- [nio-8080-exec-3] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:27.924  INFO 23744 --- [nio-8080-exec-3] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=20 
- 2026-05-25 18:52:27.926 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 18:52:27.927 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==> Parameters: 20(Long), 1(Integer) 
- 2026-05-25 18:52:27.929 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : <==      Total: 3 
- 2026-05-25 18:52:27.930 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:27.930 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 53(Long) 
- 2026-05-25 18:52:27.932 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2 
- 2026-05-25 18:52:27.932 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:27.933 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 52(Long) 
- 2026-05-25 18:52:27.933 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2 
- 2026-05-25 18:52:27.934 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:27.934 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 51(Long) 
- 2026-05-25 18:52:27.936 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2 
- 2026-05-25 18:52:31.347  INFO 23744 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:31.352  INFO 23744 --- [nio-8080-exec-9] c.s.c.user.ShoppingCartController        : 添加购物车：ShoppingCartDTO(dishId=53, setmealId=null, dishFlavor=不要香菜,重辣) 
- 2026-05-25 18:52:31.353 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? and dish_flavor = ? order by create_time asc 
- 2026-05-25 18:52:31.354 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 53(Long), 不要香菜,重辣(String) 
- 2026-05-25 18:52:31.356 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 0 
- 2026-05-25 18:52:31.357 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ? 
- 2026-05-25 18:52:31.357 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==> Parameters: 53(Long) 
- 2026-05-25 18:52:31.359 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : <==      Total: 1 
- 2026-05-25 18:52:31.359 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?) 
- 2026-05-25 18:52:31.360 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 蜀味水煮草鱼(String), 4(Long), 53(Long), null, 不要香菜,重辣(String), 1(Integer), 38.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/a6953d5a-4c18-4b30-9319-4926ee77261f.png(String),`  2026-05-25T18:52:31.359100800(LocalDateTime) 
- 2026-05-25 18:52:31.364 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1 
- 2026-05-25 18:52:31.373  INFO 23744 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:31.374  INFO 23744 --- [nio-8080-exec-2] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4 
- 2026-05-25 18:52:31.376  INFO 23744 --- [nio-8080-exec-2] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=20 
- 2026-05-25 18:52:31.376 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 18:52:31.376 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 18:52:31.376 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 18:52:31.379 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==> Parameters: 20(Long), 1(Integer) 
- 2026-05-25 18:52:31.379 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2 
- 2026-05-25 18:52:31.381 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : <==      Total: 3 
- 2026-05-25 18:52:31.382 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 18:52:31.382 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 53(Long) 
- 2026-05-25 18:52:31.384 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2 
+你说的功能完全实现了，后端：2026-05-25 18:51:59.677  INFO 23744 --- [nio-8080-exec-5] com.sky.service.impl.UserServiceImpl     : 微信登录返回结果：{"session_key":"jrwoRB2zg7v2SNuyFGIrcw==","openid":"ocsV-14l6uQ_VeCRB1Q3H3_uIFz8"}
+ 
+ 2026-05-25 18:51:59.710 ERROR 23744 --- [nio-8080-exec-5] c.a.druid.pool.DruidAbstractDataSource   : discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, lastPacketReceivedIdleMillis : 444357
+ 
+ 2026-05-25 18:51:59.712 ERROR 23744 --- [nio-8080-exec-5] c.a.druid.pool.DruidAbstractDataSource   : discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, jdbcUrl : jdbc:mysql://localhost:3306/sky_take_out?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true, lastPacketReceivedIdleMillis : 446439
+ 
+ 2026-05-25 18:51:59.771 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.UserMapper.getByOpenid    : ==>  Preparing: select * from user where openid = ?
+ 
+ 2026-05-25 18:51:59.772 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.UserMapper.getByOpenid    : ==> Parameters: ocsV-14l6uQ_VeCRB1Q3H3_uIFz8(String)
+ 
+ 2026-05-25 18:51:59.781 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.UserMapper.getByOpenid    : <==      Total: 1
+ 
+ 2026-05-25 18:51:59.835  INFO 23744 --- [nio-8080-exec-7] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:51:59.850  INFO 23744 --- [nio-8080-exec-3] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:51:59.854  INFO 23744 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:51:59.930  INFO 23744 --- [nio-8080-exec-3] c.s.controller.user.CategoryController   : 用户端根据类型查询分类：null
+ 
+ 2026-05-25 18:51:59.932 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.CategoryMapper.list       : ==>  Preparing: select * from category WHERE status = ? order by sort asc, create_time desc
+ 
+ 2026-05-25 18:51:59.994 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 18:52:00.019 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 18:51:59.986 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.CategoryMapper.list       : ==> Parameters: 1(Integer)
+ 
+ 2026-05-25 18:52:00.053 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.CategoryMapper.list       : <==      Total: 11
+ 
+ 2026-05-25 18:52:00.158 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 18:52:00.365  INFO 23744 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:00.394  INFO 23744 --- [nio-8080-exec-9] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=16
+ 
+ 2026-05-25 18:52:00.452 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 18:52:00.534 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==> Parameters: 16(Long), 1(Integer)
+ 
+ 2026-05-25 18:52:00.536 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : <==      Total: 3
+ 
+ 2026-05-25 18:52:00.537 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:00.537 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 67(Long)
+ 
+ 2026-05-25 18:52:00.567 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 18:52:00.607 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:00.669 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 66(Long)
+ 
+ 2026-05-25 18:52:00.670 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 18:52:00.672 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:00.672 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 65(Long)
+ 
+ 2026-05-25 18:52:00.674 DEBUG 23744 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 18:52:05.787  INFO 23744 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:05.788  INFO 23744 --- [io-8080-exec-10] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=24
+ 
+ 2026-05-25 18:52:05.791 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 18:52:05.792 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.DishMapper.list           : ==> Parameters: 24(Long), 1(Integer)
+ 
+ 2026-05-25 18:52:05.796 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.DishMapper.list           : <==      Total: 1
+ 
+ 2026-05-25 18:52:05.799 DEBUG 23744 --- [io-8080-exec-10] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:05.800 DEBUG 23744 --- [io-8080-exec-10] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 71(Long)
+ 
+ 2026-05-25 18:52:05.802 DEBUG 23744 --- [io-8080-exec-10] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2
+ 
+ 2026-05-25 18:52:20.553  INFO 23744 --- [nio-8080-exec-1] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:20.557  INFO 23744 --- [nio-8080-exec-1] c.s.c.user.ShoppingCartController        : 添加购物车：ShoppingCartDTO(dishId=71, setmealId=null, dishFlavor=大份,重辣)
+ 
+ 2026-05-25 18:52:20.557 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? and dish_flavor = ? order by create_time asc
+ 
+ 2026-05-25 18:52:20.563 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 71(Long), 大份,重辣(String)
+ 
+ 2026-05-25 18:52:20.564 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 0
+ 
+ 2026-05-25 18:52:20.565 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ?
+ 
+ 2026-05-25 18:52:20.566 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.getById        : ==> Parameters: 71(Long)
+ 
+ 2026-05-25 18:52:20.569 DEBUG 23744 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.getById        : <==      Total: 1
+ 
+ 2026-05-25 18:52:20.569 DEBUG 23744 --- [nio-8080-exec-1] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?)
+ 
+ 2026-05-25 18:52:20.570 DEBUG 23744 --- [nio-8080-exec-1] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 测试菜-1(String), 4(Long), 71(Long), null, 大份,重辣(String), 1(Integer), 26.00(BigDecimal), http://localhost:8080/uploads/f756c50e-17fc-49f8-9265-a2f379b1e3fc.jpg(String), 2026-05-25T18:52:20.569435(LocalDateTime)
+ 
+ 2026-05-25 18:52:20.592 DEBUG 23744 --- [nio-8080-exec-1] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1
+ 
+ 2026-05-25 18:52:20.611  INFO 23744 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:20.612 DEBUG 23744 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 18:52:20.612  INFO 23744 --- [nio-8080-exec-4] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:20.613 DEBUG 23744 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 18:52:20.614  INFO 23744 --- [nio-8080-exec-4] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=24
+ 
+ 2026-05-25 18:52:20.615 DEBUG 23744 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2
+ 
+ 2026-05-25 18:52:20.619 DEBUG 23744 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 18:52:20.620 DEBUG 23744 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==> Parameters: 24(Long), 1(Integer)
+ 
+ 2026-05-25 18:52:20.621 DEBUG 23744 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : <==      Total: 1
+ 
+ 2026-05-25 18:52:20.622 DEBUG 23744 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:20.622 DEBUG 23744 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 71(Long)
+ 
+ 2026-05-25 18:52:20.624 DEBUG 23744 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2
+ 
+ 2026-05-25 18:52:23.285  INFO 23744 --- [nio-8080-exec-5] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:23.292  INFO 23744 --- [nio-8080-exec-5] c.s.c.user.ShoppingCartController        : 购物车减一：ShoppingCartDTO(dishId=null, setmealId=null, dishFlavor=null)
+ 
+ 2026-05-25 18:52:23.295 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 18:52:23.296 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 18:52:23.299 DEBUG 23744 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2
+ 
+ 2026-05-25 18:52:23.300 DEBUG 23744 --- [nio-8080-exec-5] c.s.m.ShoppingCartMapper.deleteById      : ==>  Preparing: delete from shopping_cart where id = ?
+ 
+ 2026-05-25 18:52:23.300 DEBUG 23744 --- [nio-8080-exec-5] c.s.m.ShoppingCartMapper.deleteById      : ==> Parameters: 17(Long)
+ 
+ 2026-05-25 18:52:23.323 DEBUG 23744 --- [nio-8080-exec-5] c.s.m.ShoppingCartMapper.deleteById      : <==    Updates: 1
+ 
+ 2026-05-25 18:52:23.342  INFO 23744 --- [nio-8080-exec-7] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:23.345 DEBUG 23744 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 18:52:23.345 DEBUG 23744 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 18:52:23.345  INFO 23744 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:23.346 DEBUG 23744 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 18:52:23.347  INFO 23744 --- [nio-8080-exec-8] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=24
+ 
+ 2026-05-25 18:52:23.348 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 18:52:23.349 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.DishMapper.list           : ==> Parameters: 24(Long), 1(Integer)
+ 
+ 2026-05-25 18:52:23.350 DEBUG 23744 --- [nio-8080-exec-8] com.sky.mapper.DishMapper.list           : <==      Total: 1
+ 
+ 2026-05-25 18:52:23.350 DEBUG 23744 --- [nio-8080-exec-8] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:23.352 DEBUG 23744 --- [nio-8080-exec-8] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 71(Long)
+ 
+ 2026-05-25 18:52:23.353 DEBUG 23744 --- [nio-8080-exec-8] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2
+ 
+ 2026-05-25 18:52:27.921  INFO 23744 --- [nio-8080-exec-3] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:27.924  INFO 23744 --- [nio-8080-exec-3] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=20
+ 
+ 2026-05-25 18:52:27.926 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 18:52:27.927 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==> Parameters: 20(Long), 1(Integer)
+ 
+ 2026-05-25 18:52:27.929 DEBUG 23744 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : <==      Total: 3
+ 
+ 2026-05-25 18:52:27.930 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:27.930 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 53(Long)
+ 
+ 2026-05-25 18:52:27.932 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2
+ 
+ 2026-05-25 18:52:27.932 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:27.933 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 52(Long)
+ 
+ 2026-05-25 18:52:27.933 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2
+ 
+ 2026-05-25 18:52:27.934 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:27.934 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 51(Long)
+ 
+ 2026-05-25 18:52:27.936 DEBUG 23744 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2
+ 
+ 2026-05-25 18:52:31.347  INFO 23744 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:31.352  INFO 23744 --- [nio-8080-exec-9] c.s.c.user.ShoppingCartController        : 添加购物车：ShoppingCartDTO(dishId=53, setmealId=null, dishFlavor=不要香菜,重辣)
+ 
+ 2026-05-25 18:52:31.353 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? and dish_flavor = ? order by create_time asc
+ 
+ 2026-05-25 18:52:31.354 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 53(Long), 不要香菜,重辣(String)
+ 
+ 2026-05-25 18:52:31.356 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 0
+ 
+ 2026-05-25 18:52:31.357 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ?
+ 
+ 2026-05-25 18:52:31.357 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==> Parameters: 53(Long)
+ 
+ 2026-05-25 18:52:31.359 DEBUG 23744 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : <==      Total: 1
+ 
+ 2026-05-25 18:52:31.359 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?)
+ 
+ 2026-05-25 18:52:31.360 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 蜀味水煮草鱼(String), 4(Long), 53(Long), null, 不要香菜,重辣(String), 1(Integer), 38.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/a6953d5a-4c18-4b30-9319-4926ee77261f.png(String),`  2026-05-25T18:52:31.359100800(LocalDateTime)
+ 
+ 2026-05-25 18:52:31.364 DEBUG 23744 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1
+ 
+ 2026-05-25 18:52:31.373  INFO 23744 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:31.374  INFO 23744 --- [nio-8080-exec-2] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk3MTM1MTksInVzZXJJZCI6NH0.Ay8_zf4Sldi1a0Eh0fIw7VQsE_0n9pH2yQBj_HwCny4
+ 
+ 2026-05-25 18:52:31.376  INFO 23744 --- [nio-8080-exec-2] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=20
+ 
+ 2026-05-25 18:52:31.376 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 18:52:31.376 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 18:52:31.376 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 18:52:31.379 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : ==> Parameters: 20(Long), 1(Integer)
+ 
+ 2026-05-25 18:52:31.379 DEBUG 23744 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 2
+ 
+ 2026-05-25 18:52:31.381 DEBUG 23744 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.list           : <==      Total: 3
+ 
+ 2026-05-25 18:52:31.382 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 18:52:31.382 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 53(Long)
+ 
+ 2026-05-25 18:52:31.384 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 2
+ 
  2026-05-25 18:52:31.385 DEBUG 23744 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id =
 
 ## Assistant
@@ -8109,139 +8249,272 @@ AppSecret: 你在微信后台看到的新值
 你现在先从一个最普通、没有规格的菜开始点 `+`，这样最稳。
 
 ## User
-好的，前端你提出来的功能我都测试成功了，后端日志是：2026-05-25 12:37:16.572 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.572 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long) 
- 2026-05-25 12:37:16.578 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 12:37:16.578 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.578 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long) 
- 2026-05-25 12:37:16.579 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.579 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.580 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long) 
- 2026-05-25 12:37:16.581 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.585  INFO 18816 --- [nio-8080-exec-1] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:16.586 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 12:37:16.586 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 12:37:16.597 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 12:37:16.607  INFO 18816 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:16.608  INFO 18816 --- [nio-8080-exec-6] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18 
- 2026-05-25 12:37:16.609 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 12:37:16.609 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer) 
- 2026-05-25 12:37:16.715  INFO 18816 --- [nio-8080-exec-5] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:16.716 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 12:37:16.729 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : <==      Total: 4 
- 2026-05-25 12:37:16.730 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.730 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long) 
- 2026-05-25 12:37:16.731 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 12:37:16.731 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 12:37:16.737 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.756 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.757 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long) 
- 2026-05-25 12:37:16.758 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 12:37:16.759 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.759 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long) 
- 2026-05-25 12:37:16.760 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.760 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.760 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long) 
- 2026-05-25 12:37:16.761 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.777  INFO 18816 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:16.778 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 12:37:16.779 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 12:37:16.833  INFO 18816 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:16.898  INFO 18816 --- [nio-8080-exec-9] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18 
- 2026-05-25 12:37:16.899 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 12:37:16.899 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer) 
- 2026-05-25 12:37:16.961 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 12:37:16.964 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : <==      Total: 4 
- 2026-05-25 12:37:16.966 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.966 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long) 
- 2026-05-25 12:37:16.968 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.968 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.969 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long) 
- 2026-05-25 12:37:16.972 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 12:37:16.972 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.974 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long) 
- 2026-05-25 12:37:16.975 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.975 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:16.975 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long) 
- 2026-05-25 12:37:16.976 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:16.999  INFO 18816 --- [nio-8080-exec-4] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:17.000  INFO 18816 --- [nio-8080-exec-4] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18 
- 2026-05-25 12:37:17.019  INFO 18816 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:17.019 DEBUG 18816 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 12:37:17.019 DEBUG 18816 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer) 
- 2026-05-25 12:37:17.019 DEBUG 18816 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 12:37:17.020 DEBUG 18816 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 12:37:17.020 DEBUG 18816 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 12:37:17.020 DEBUG 18816 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : <==      Total: 4 
- 2026-05-25 12:37:17.021 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.021 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long) 
- 2026-05-25 12:37:17.022 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:17.022 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.022 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long) 
- 2026-05-25 12:37:17.023 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 12:37:17.024 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.024 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long) 
- 2026-05-25 12:37:17.024 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:17.025 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.025 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long) 
- 2026-05-25 12:37:17.025 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:17.050  INFO 18816 --- [nio-8080-exec-3] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:17.114  INFO 18816 --- [nio-8080-exec-3] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18 
- 2026-05-25 12:37:17.148 DEBUG 18816 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 12:37:17.148 DEBUG 18816 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer) 
- 2026-05-25 12:37:17.148 DEBUG 18816 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : <==      Total: 4 
- 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long) 
- 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long) 
- 2026-05-25 12:37:17.151 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long) 
- 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:17.153 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long) 
- 2026-05-25 12:37:17.153 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:18.360  INFO 18816 --- [nio-8080-exec-7] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:18.361  INFO 18816 --- [nio-8080-exec-7] c.s.c.user.ShoppingCartController        : 购物车减一：ShoppingCartDTO(dishId=61, setmealId=null, dishFlavor=null) 
- 2026-05-25 12:37:18.363 DEBUG 18816 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? order by create_time asc 
- 2026-05-25 12:37:18.363 DEBUG 18816 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 61(Long) 
- 2026-05-25 12:37:18.365 DEBUG 18816 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 12:37:18.366 DEBUG 18816 --- [nio-8080-exec-7] c.s.m.S.updateNumberById                 : ==>  Preparing: update shopping_cart set number = ? where id = ? 
- 2026-05-25 12:37:18.366 DEBUG 18816 --- [nio-8080-exec-7] c.s.m.S.updateNumberById                 : ==> Parameters: 2(Integer), 9(Long) 
- 2026-05-25 12:37:18.369 DEBUG 18816 --- [nio-8080-exec-7] c.s.m.S.updateNumberById                 : <==    Updates: 1 
- 2026-05-25 12:37:18.384  INFO 18816 --- [nio-8080-exec-2] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:18.386  INFO 18816 --- [nio-8080-exec-1] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:18.387  INFO 18816 --- [nio-8080-exec-1] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18 
- 2026-05-25 12:37:18.387 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 12:37:18.387 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer) 
- 2026-05-25 12:37:18.394 DEBUG 18816 --- [nio-8080-exec-2] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 12:37:18.394 DEBUG 18816 --- [nio-8080-exec-2] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 12:37:18.394 DEBUG 18816 --- [nio-8080-exec-2] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 12:37:18.396 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.list           : <==      Total: 4 
- 2026-05-25 12:37:18.397 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:18.397 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long) 
- 2026-05-25 12:37:18.406 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:18.407 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:18.407 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long) 
- 2026-05-25 12:37:18.414 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 12:37:18.416 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:18.416 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long) 
- 2026-05-25 12:37:18.420 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:18.420 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 12:37:18.421 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long) 
- 2026-05-25 12:37:18.422 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0 
- 2026-05-25 12:37:19.048  INFO 18816 --- [nio-8080-exec-5] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:19.070  INFO 18816 --- [nio-8080-exec-5] c.s.c.user.ShoppingCartController        : 购物车减一：ShoppingCartDTO(dishId=61, setmealId=null, dishFlavor=null) 
- 2026-05-25 12:37:19.071 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? order by create_time asc 
- 2026-05-25 12:37:19.082 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 61(Long) 
- 2026-05-25 12:37:19.083 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 12:37:19.084 DEBUG 18816 --- [nio-8080-exec-5] c.s.m.S.updateNumberById                 : ==>  Preparing: update shopping_cart set number = ? where id = ? 
- 2026-05-25 12:37:19.084 DEBUG 18816 --- [nio-8080-exec-5] c.s.m.S.updateNumberById                 : ==> Parameters: 1(Integer), 9(Long) 
- 2026-05-25 12:37:19.096 DEBUG 18816 --- [nio-8080-exec-5] c.s.m.S.updateNumberById                 : <==    Updates: 1 
- 2026-05-25 12:37:19.111  INFO 18816 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 12:37:19.112 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 12:37:19.113  INFO 18816 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
+好的，前端你提出来的功能我都测试成功了，后端日志是：2026-05-25 12:37:16.572 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.572 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long)
+ 
+ 2026-05-25 12:37:16.578 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 12:37:16.578 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.578 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long)
+ 
+ 2026-05-25 12:37:16.579 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.579 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.580 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long)
+ 
+ 2026-05-25 12:37:16.581 DEBUG 18816 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.585  INFO 18816 --- [nio-8080-exec-1] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:16.586 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:16.586 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 12:37:16.597 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 12:37:16.607  INFO 18816 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:16.608  INFO 18816 --- [nio-8080-exec-6] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18
+ 
+ 2026-05-25 12:37:16.609 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 12:37:16.609 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer)
+ 
+ 2026-05-25 12:37:16.715  INFO 18816 --- [nio-8080-exec-5] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:16.716 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:16.729 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : <==      Total: 4
+ 
+ 2026-05-25 12:37:16.730 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.730 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long)
+ 
+ 2026-05-25 12:37:16.731 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 12:37:16.731 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 12:37:16.737 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.756 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.757 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long)
+ 
+ 2026-05-25 12:37:16.758 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 12:37:16.759 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.759 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long)
+ 
+ 2026-05-25 12:37:16.760 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.760 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.760 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long)
+ 
+ 2026-05-25 12:37:16.761 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.777  INFO 18816 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:16.778 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:16.779 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 12:37:16.833  INFO 18816 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:16.898  INFO 18816 --- [nio-8080-exec-9] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18
+ 
+ 2026-05-25 12:37:16.899 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 12:37:16.899 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer)
+ 
+ 2026-05-25 12:37:16.961 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 12:37:16.964 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.list           : <==      Total: 4
+ 
+ 2026-05-25 12:37:16.966 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.966 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long)
+ 
+ 2026-05-25 12:37:16.968 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.968 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.969 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long)
+ 
+ 2026-05-25 12:37:16.972 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 12:37:16.972 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.974 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long)
+ 
+ 2026-05-25 12:37:16.975 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.975 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:16.975 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long)
+ 
+ 2026-05-25 12:37:16.976 DEBUG 18816 --- [nio-8080-exec-9] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:16.999  INFO 18816 --- [nio-8080-exec-4] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:17.000  INFO 18816 --- [nio-8080-exec-4] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18
+ 
+ 2026-05-25 12:37:17.019  INFO 18816 --- [io-8080-exec-10] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:17.019 DEBUG 18816 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 12:37:17.019 DEBUG 18816 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer)
+ 
+ 2026-05-25 12:37:17.019 DEBUG 18816 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:17.020 DEBUG 18816 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 12:37:17.020 DEBUG 18816 --- [io-8080-exec-10] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 12:37:17.020 DEBUG 18816 --- [nio-8080-exec-4] com.sky.mapper.DishMapper.list           : <==      Total: 4
+ 
+ 2026-05-25 12:37:17.021 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.021 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long)
+ 
+ 2026-05-25 12:37:17.022 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:17.022 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.022 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long)
+ 
+ 2026-05-25 12:37:17.023 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 12:37:17.024 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.024 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long)
+ 
+ 2026-05-25 12:37:17.024 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:17.025 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.025 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long)
+ 
+ 2026-05-25 12:37:17.025 DEBUG 18816 --- [nio-8080-exec-4] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:17.050  INFO 18816 --- [nio-8080-exec-3] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:17.114  INFO 18816 --- [nio-8080-exec-3] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18
+ 
+ 2026-05-25 12:37:17.148 DEBUG 18816 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 12:37:17.148 DEBUG 18816 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer)
+ 
+ 2026-05-25 12:37:17.148 DEBUG 18816 --- [nio-8080-exec-3] com.sky.mapper.DishMapper.list           : <==      Total: 4
+ 
+ 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long)
+ 
+ 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.150 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long)
+ 
+ 2026-05-25 12:37:17.151 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long)
+ 
+ 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:17.152 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:17.153 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long)
+ 
+ 2026-05-25 12:37:17.153 DEBUG 18816 --- [nio-8080-exec-3] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:18.360  INFO 18816 --- [nio-8080-exec-7] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:18.361  INFO 18816 --- [nio-8080-exec-7] c.s.c.user.ShoppingCartController        : 购物车减一：ShoppingCartDTO(dishId=61, setmealId=null, dishFlavor=null)
+ 
+ 2026-05-25 12:37:18.363 DEBUG 18816 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:18.363 DEBUG 18816 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 61(Long)
+ 
+ 2026-05-25 12:37:18.365 DEBUG 18816 --- [nio-8080-exec-7] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 12:37:18.366 DEBUG 18816 --- [nio-8080-exec-7] c.s.m.S.updateNumberById                 : ==>  Preparing: update shopping_cart set number = ? where id = ?
+ 
+ 2026-05-25 12:37:18.366 DEBUG 18816 --- [nio-8080-exec-7] c.s.m.S.updateNumberById                 : ==> Parameters: 2(Integer), 9(Long)
+ 
+ 2026-05-25 12:37:18.369 DEBUG 18816 --- [nio-8080-exec-7] c.s.m.S.updateNumberById                 : <==    Updates: 1
+ 
+ 2026-05-25 12:37:18.384  INFO 18816 --- [nio-8080-exec-2] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:18.386  INFO 18816 --- [nio-8080-exec-1] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:18.387  INFO 18816 --- [nio-8080-exec-1] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=18
+ 
+ 2026-05-25 12:37:18.387 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 12:37:18.387 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.list           : ==> Parameters: 18(Long), 1(Integer)
+ 
+ 2026-05-25 12:37:18.394 DEBUG 18816 --- [nio-8080-exec-2] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:18.394 DEBUG 18816 --- [nio-8080-exec-2] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 12:37:18.394 DEBUG 18816 --- [nio-8080-exec-2] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 12:37:18.396 DEBUG 18816 --- [nio-8080-exec-1] com.sky.mapper.DishMapper.list           : <==      Total: 4
+ 
+ 2026-05-25 12:37:18.397 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:18.397 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 61(Long)
+ 
+ 2026-05-25 12:37:18.406 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:18.407 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:18.407 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 60(Long)
+ 
+ 2026-05-25 12:37:18.414 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 12:37:18.416 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:18.416 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 59(Long)
+ 
+ 2026-05-25 12:37:18.420 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:18.420 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 12:37:18.421 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 58(Long)
+ 
+ 2026-05-25 12:37:18.422 DEBUG 18816 --- [nio-8080-exec-1] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 0
+ 
+ 2026-05-25 12:37:19.048  INFO 18816 --- [nio-8080-exec-5] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:19.070  INFO 18816 --- [nio-8080-exec-5] c.s.c.user.ShoppingCartController        : 购物车减一：ShoppingCartDTO(dishId=61, setmealId=null, dishFlavor=null)
+ 
+ 2026-05-25 12:37:19.071 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:19.082 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 61(Long)
+ 
+ 2026-05-25 12:37:19.083 DEBUG 18816 --- [nio-8080-exec-5] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 12:37:19.084 DEBUG 18816 --- [nio-8080-exec-5] c.s.m.S.updateNumberById                 : ==>  Preparing: update shopping_cart set number = ? where id = ?
+ 
+ 2026-05-25 12:37:19.084 DEBUG 18816 --- [nio-8080-exec-5] c.s.m.S.updateNumberById                 : ==> Parameters: 1(Integer), 9(Long)
+ 
+ 2026-05-25 12:37:19.096 DEBUG 18816 --- [nio-8080-exec-5] c.s.m.S.updateNumberById                 : <==    Updates: 1
+ 
+ 2026-05-25 12:37:19.111  INFO 18816 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 12:37:19.112 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 12:37:19.113  INFO 18816 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
  2026-05-25 12:37:19.113 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.ShoppingCartMapper.list   : ==> Par
 
 ## Assistant
@@ -8386,34 +8659,62 @@ AppSecret: 你在微信后台看到的新值
 
 ## User
 可以，而且可以选规格，可以在购物车看到选择规格 
- 后端：2026-05-25 13:41:34.430  INFO 18816 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 13:41:34.433  INFO 18816 --- [nio-8080-exec-9] c.s.c.user.ShoppingCartController        : 添加购物车：ShoppingCartDTO(dishId=67, setmealId=null, dishFlavor=中辣) 
- 2026-05-25 13:41:34.433 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? and dish_flavor = ? order by create_time asc 
- 2026-05-25 13:41:34.434 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 67(Long), 中辣(String) 
- 2026-05-25 13:41:34.439 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 0 
- 2026-05-25 13:41:34.441 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ? 
- 2026-05-25 13:41:34.442 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==> Parameters: 67(Long) 
- 2026-05-25 13:41:34.444 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : <==      Total: 1 
- 2026-05-25 13:41:34.446 DEBUG 18816 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?) 
- 2026-05-25 13:41:34.447 DEBUG 18816 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 鮰鱼2斤(String), 4(Long), 67(Long), null, 中辣(String), 1(Integer), 72.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/8cfcc576-4b66-4a09-ac68-ad5b273c2590.png(String),`  2026-05-25T13:41:34.445771800(LocalDateTime) 
- 2026-05-25 13:41:34.451 DEBUG 18816 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1 
- 2026-05-25 13:41:34.464  INFO 18816 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 13:41:34.466  INFO 18816 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34 
- 2026-05-25 13:41:34.467 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc 
- 2026-05-25 13:41:34.467 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long) 
- 2026-05-25 13:41:34.468  INFO 18816 --- [nio-8080-exec-6] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=16 
- 2026-05-25 13:41:34.469 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1 
- 2026-05-25 13:41:34.469 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc 
- 2026-05-25 13:41:34.470 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==> Parameters: 16(Long), 1(Integer) 
- 2026-05-25 13:41:34.470 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : <==      Total: 3 
- 2026-05-25 13:41:34.471 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 13:41:34.471 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 67(Long) 
- 2026-05-25 13:41:34.472 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 13:41:34.473 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 13:41:34.473 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 66(Long) 
- 2026-05-25 13:41:34.474 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1 
- 2026-05-25 13:41:34.475 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ? 
- 2026-05-25 13:41:34.475 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 65(Long) 
+ 后端：2026-05-25 13:41:34.430  INFO 18816 --- [nio-8080-exec-9] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 13:41:34.433  INFO 18816 --- [nio-8080-exec-9] c.s.c.user.ShoppingCartController        : 添加购物车：ShoppingCartDTO(dishId=67, setmealId=null, dishFlavor=中辣)
+ 
+ 2026-05-25 13:41:34.433 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? and dish_id = ? and dish_flavor = ? order by create_time asc
+ 
+ 2026-05-25 13:41:34.434 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long), 67(Long), 中辣(String)
+ 
+ 2026-05-25 13:41:34.439 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 0
+ 
+ 2026-05-25 13:41:34.441 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==>  Preparing: select d.id, d.name, d.category_id as categoryId, d.price, d.image, d.description, d.status, d.update_time as updateTime, c.name as categoryName from dish d left join category c on d.category_id = c.id where d.id = ?
+ 
+ 2026-05-25 13:41:34.442 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : ==> Parameters: 67(Long)
+ 
+ 2026-05-25 13:41:34.444 DEBUG 18816 --- [nio-8080-exec-9] com.sky.mapper.DishMapper.getById        : <==      Total: 1
+ 
+ 2026-05-25 13:41:34.446 DEBUG 18816 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==>  Preparing: insert into shopping_cart (name, user_id, dish_id, setmeal_id, dish_flavor, number, amount, image, create_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?)
+ 
+ 2026-05-25 13:41:34.447 DEBUG 18816 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : ==> Parameters: 鮰鱼2斤(String), 4(Long), 67(Long), null, 中辣(String), 1(Integer), 72.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/8cfcc576-4b66-4a09-ac68-ad5b273c2590.png(String),`  2026-05-25T13:41:34.445771800(LocalDateTime)
+ 
+ 2026-05-25 13:41:34.451 DEBUG 18816 --- [nio-8080-exec-9] c.sky.mapper.ShoppingCartMapper.insert   : <==    Updates: 1
+ 
+ 2026-05-25 13:41:34.464  INFO 18816 --- [nio-8080-exec-8] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 13:41:34.466  INFO 18816 --- [nio-8080-exec-6] c.s.interceptor.JwtTokenUserInterceptor  : 用户端 jwt 校验:eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3Nzk2OTA0OTYsInVzZXJJZCI6NH0.Ai0YQ57WlGMdwjF8dHu7AWlgN7xjj9uvCYFFpjuEU34
+ 
+ 2026-05-25 13:41:34.467 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==>  Preparing: select * from shopping_cart WHERE user_id = ? order by create_time asc
+ 
+ 2026-05-25 13:41:34.467 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : ==> Parameters: 4(Long)
+ 
+ 2026-05-25 13:41:34.468  INFO 18816 --- [nio-8080-exec-6] com.sky.controller.user.DishController   : 用户端根据分类查询菜品：categoryId=16
+ 
+ 2026-05-25 13:41:34.469 DEBUG 18816 --- [nio-8080-exec-8] com.sky.mapper.ShoppingCartMapper.list   : <==      Total: 1
+ 
+ 2026-05-25 13:41:34.469 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==>  Preparing: select * from dish WHERE category_id = ? and status = ? order by create_time desc
+ 
+ 2026-05-25 13:41:34.470 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : ==> Parameters: 16(Long), 1(Integer)
+ 
+ 2026-05-25 13:41:34.470 DEBUG 18816 --- [nio-8080-exec-6] com.sky.mapper.DishMapper.list           : <==      Total: 3
+ 
+ 2026-05-25 13:41:34.471 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 13:41:34.471 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 67(Long)
+ 
+ 2026-05-25 13:41:34.472 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 13:41:34.473 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 13:41:34.473 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 66(Long)
+ 
+ 2026-05-25 13:41:34.474 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
+ 
+ 2026-05-25 13:41:34.475 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==>  Preparing: select * from dish_flavor where dish_id = ?
+ 
+ 2026-05-25 13:41:34.475 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : ==> Parameters: 65(Long)
+ 
  2026-05-25 13:41:34.476 DEBUG 18816 --- [nio-8080-exec-6] c.s.mapper.DishFlavorMapper.getByDishId  : <==      Total: 1
 
 ## Assistant
@@ -20469,15 +20770,22 @@ POST方法：{
      "msg": null, 
      "data": null 
  } 
- 控制台：2026-05-17 12:51:24.115  INFO 1588 --- [nio-8080-exec-2] com.sky.aspect.AutoFillAspect            : 开始进行公共字段自动填充... 
- 2026-05-17 12:51:24.145 DEBUG 1588 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==>  Preparing: insert into dish (name, category_id, price, image, description, status, create_time, update_time, create_user, update_user) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?) 
- 2026-05-17 12:51:24.170 DEBUG 1588 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==> Parameters: Day3测试菜品(String), 24(Long), 18.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png(String),`  Day3新增菜品测试(String), 1(Integer), 2026-05-17T12:51:24.117459300(LocalDateTime), 2026-05-17T12:51:24.117459300(LocalDateTime), 1(Long), 1(Long) 
- 2026-05-17 12:51:24.204 DEBUG 1588 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : <==    Updates: 1 
- 2026-05-17 12:51:24.396 DEBUG 1588 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==>  Preparing: insert into dish_flavor (dish_id, name, value) values (?, ?, ?) , (?, ?, ?) 
- 2026-05-17 12:51:24.396 DEBUG 1588 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==> Parameters: 70(Long), 辣度(String), ["不辣","微辣","中辣"](String), 70(Long), 忌口(String), ["不要葱","不要蒜"](String) 
+ 控制台：2026-05-17 12:51:24.115  INFO 1588 --- [nio-8080-exec-2] com.sky.aspect.AutoFillAspect            : 开始进行公共字段自动填充...
+ 
+ 2026-05-17 12:51:24.145 DEBUG 1588 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==>  Preparing: insert into dish (name, category_id, price, image, description, status, create_time, update_time, create_user, update_user) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ 
+ 2026-05-17 12:51:24.170 DEBUG 1588 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==> Parameters: Day3测试菜品(String), 24(Long), 18.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png(String),`  Day3新增菜品测试(String), 1(Integer), 2026-05-17T12:51:24.117459300(LocalDateTime), 2026-05-17T12:51:24.117459300(LocalDateTime), 1(Long), 1(Long)
+ 
+ 2026-05-17 12:51:24.204 DEBUG 1588 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : <==    Updates: 1
+ 
+ 2026-05-17 12:51:24.396 DEBUG 1588 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==>  Preparing: insert into dish_flavor (dish_id, name, value) values (?, ?, ?) , (?, ?, ?)
+ 
+ 2026-05-17 12:51:24.396 DEBUG 1588 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==> Parameters: 70(Long), 辣度(String), ["不辣","微辣","中辣"](String), 70(Long), 忌口(String), ["不要葱","不要蒜"](String)
+ 
  2026-05-17 12:51:24.399 DEBUG 1588 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : <==    Updates: 2 
  NAvicat：70	Day3测试菜品	24	18.00	 `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png` 	Day3新增菜品测试	1	2026-05-17 12:51:24	2026-05-17 12:51:24	1	1 
- 以及104 	 70 	 辣度 	 ["不辣","微辣","中辣"] 
+ 
+以及104 	 70 	 辣度 	 ["不辣","微辣","中辣"] 
  105 	 70 	 忌口 	 ["不要葱","不要蒜"]
 
 ## Assistant
@@ -20628,204 +20936,402 @@ ok我们继续
 你先测，我继续盯着你这一小步。
 
 ## User
-GET方法返回：{ 
-     "code": 1, 
-     "msg": null, 
-     "data": { 
-         "total": 25, 
-         "records": [ 
-             { 
-                 "id": 70, 
-                 "name": "Day3测试菜品", 
-                 "categoryId": 24, 
-                 "price": 18.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png` ", 
-                 "description": "Day3新增菜品测试", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2026, 
-                     5, 
-                     17, 
-                     12, 
-                     51, 
-                     24 
-                 ], 
-                 "categoryName": "Day3测试分类-已修改", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 69, 
-                 "name": "平菇豆腐汤", 
-                 "categoryId": 21, 
-                 "price": 6.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/16d0a3d6-2253-4cfc-9b49-bf7bd9eb2ad2.png` ", 
-                 "description": "配料：豆腐，平菇", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     55, 
-                     2 
-                 ], 
-                 "categoryName": "汤类", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 68, 
-                 "name": "鸡蛋汤", 
-                 "categoryId": 21, 
-                 "price": 4.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/c09a0ee8-9d19-428d-81b9-746221824113.png` ", 
-                 "description": "配料：鸡蛋，紫菜", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     54, 
-                     25 
-                 ], 
-                 "categoryName": "汤类", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 67, 
-                 "name": "鮰鱼2斤", 
-                 "categoryId": 16, 
-                 "price": 72.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/8cfcc576-4b66-4a09-ac68-ad5b273c2590.png` ", 
-                 "description": "原料：鮰鱼，黄豆芽，莲藕", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     43, 
-                     56 
-                 ], 
-                 "categoryName": "蜀味烤鱼", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 66, 
-                 "name": "江团鱼2斤", 
-                 "categoryId": 16, 
-                 "price": 119.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/a101a1e9-8f8b-47b2-afa4-1abd47ea0a87.png` ", 
-                 "description": "配料：江团鱼，黄豆芽，莲藕", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     42, 
-                     42 
-                 ], 
-                 "categoryName": "蜀味烤鱼", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 65, 
-                 "name": "草鱼2斤", 
-                 "categoryId": 16, 
-                 "price": 68.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/b544d3ba-a1ae-4d20-a860-81cb5dec9e03.png` ", 
-                 "description": "原料：草鱼，黄豆芽，莲藕", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     41, 
-                     8 
-                 ], 
-                 "categoryName": "蜀味烤鱼", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 64, 
-                 "name": "馋嘴牛蛙", 
-                 "categoryId": 17, 
-                 "price": 88.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/7a55b845-1f2b-41fa-9486-76d187ee9ee1.png` ", 
-                 "description": "配料：鲜活牛蛙，丝瓜，黄豆芽", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     37, 
-                     52 
-                 ], 
-                 "categoryName": "蜀味牛蛙", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 63, 
-                 "name": "香锅牛蛙", 
-                 "categoryId": 17, 
-                 "price": 88.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/f5ac8455-4793-450c-97ba-173795c34626.png` ", 
-                 "description": "配料：鲜活牛蛙，莲藕，青笋", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     35, 
-                     40 
-                 ], 
-                 "categoryName": "蜀味牛蛙", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 62, 
-                 "name": "金汤酸菜牛蛙", 
-                 "categoryId": 17, 
-                 "price": 88.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/7694a5d8-7938-4e9d-8b9e-2075983a2e38.png` ", 
-                 "description": "原料：鲜活牛蛙，酸菜", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     33, 
-                     5 
-                 ], 
-                 "categoryName": "蜀味牛蛙", 
-                 "flavors": [] 
-             }, 
-             { 
-                 "id": 61, 
-                 "name": "剁椒鱼头", 
-                 "categoryId": 18, 
-                 "price": 66.00, 
-                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/13da832f-ef2c-484d-8370-5934a1045a06.png` ", 
-                 "description": "原料：鲢鱼，剁椒", 
-                 "status": 1, 
-                 "updateTime": [ 
-                     2022, 
-                     6, 
-                     10, 
-                     10, 
-                     28, 
-                     54 
-                 ], 
-                 "categoryName": "特色蒸菜", 
-                 "flavors": [] 
-             } 
-         ] 
-     } 
+GET方法返回：{
+ 
+     "code": 1,
+ 
+     "msg": null,
+ 
+     "data": {
+ 
+         "total": 25,
+ 
+         "records": [
+ 
+             {
+ 
+                 "id": 70,
+ 
+                 "name": "Day3测试菜品",
+ 
+                 "categoryId": 24,
+ 
+                 "price": 18.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png` ",
+ 
+                 "description": "Day3新增菜品测试",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2026,
+ 
+                     5,
+ 
+                     17,
+ 
+                     12,
+ 
+                     51,
+ 
+                     24
+ 
+                 ],
+ 
+                 "categoryName": "Day3测试分类-已修改",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 69,
+ 
+                 "name": "平菇豆腐汤",
+ 
+                 "categoryId": 21,
+ 
+                 "price": 6.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/16d0a3d6-2253-4cfc-9b49-bf7bd9eb2ad2.png` ",
+ 
+                 "description": "配料：豆腐，平菇",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     55,
+ 
+                     2
+ 
+                 ],
+ 
+                 "categoryName": "汤类",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 68,
+ 
+                 "name": "鸡蛋汤",
+ 
+                 "categoryId": 21,
+ 
+                 "price": 4.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/c09a0ee8-9d19-428d-81b9-746221824113.png` ",
+ 
+                 "description": "配料：鸡蛋，紫菜",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     54,
+ 
+                     25
+ 
+                 ],
+ 
+                 "categoryName": "汤类",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 67,
+ 
+                 "name": "鮰鱼2斤",
+ 
+                 "categoryId": 16,
+ 
+                 "price": 72.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/8cfcc576-4b66-4a09-ac68-ad5b273c2590.png` ",
+ 
+                 "description": "原料：鮰鱼，黄豆芽，莲藕",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     43,
+ 
+                     56
+ 
+                 ],
+ 
+                 "categoryName": "蜀味烤鱼",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 66,
+ 
+                 "name": "江团鱼2斤",
+ 
+                 "categoryId": 16,
+ 
+                 "price": 119.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/a101a1e9-8f8b-47b2-afa4-1abd47ea0a87.png` ",
+ 
+                 "description": "配料：江团鱼，黄豆芽，莲藕",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     42,
+ 
+                     42
+ 
+                 ],
+ 
+                 "categoryName": "蜀味烤鱼",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 65,
+ 
+                 "name": "草鱼2斤",
+ 
+                 "categoryId": 16,
+ 
+                 "price": 68.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/b544d3ba-a1ae-4d20-a860-81cb5dec9e03.png` ",
+ 
+                 "description": "原料：草鱼，黄豆芽，莲藕",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     41,
+ 
+                     8
+ 
+                 ],
+ 
+                 "categoryName": "蜀味烤鱼",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 64,
+ 
+                 "name": "馋嘴牛蛙",
+ 
+                 "categoryId": 17,
+ 
+                 "price": 88.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/7a55b845-1f2b-41fa-9486-76d187ee9ee1.png` ",
+ 
+                 "description": "配料：鲜活牛蛙，丝瓜，黄豆芽",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     37,
+ 
+                     52
+ 
+                 ],
+ 
+                 "categoryName": "蜀味牛蛙",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 63,
+ 
+                 "name": "香锅牛蛙",
+ 
+                 "categoryId": 17,
+ 
+                 "price": 88.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/f5ac8455-4793-450c-97ba-173795c34626.png` ",
+ 
+                 "description": "配料：鲜活牛蛙，莲藕，青笋",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     35,
+ 
+                     40
+ 
+                 ],
+ 
+                 "categoryName": "蜀味牛蛙",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 62,
+ 
+                 "name": "金汤酸菜牛蛙",
+ 
+                 "categoryId": 17,
+ 
+                 "price": 88.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/7694a5d8-7938-4e9d-8b9e-2075983a2e38.png` ",
+ 
+                 "description": "原料：鲜活牛蛙，酸菜",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     33,
+ 
+                     5
+ 
+                 ],
+ 
+                 "categoryName": "蜀味牛蛙",
+ 
+                 "flavors": []
+ 
+             },
+ 
+             {
+ 
+                 "id": 61,
+ 
+                 "name": "剁椒鱼头",
+ 
+                 "categoryId": 18,
+ 
+                 "price": 66.00,
+ 
+                 "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/13da832f-ef2c-484d-8370-5934a1045a06.png` ",
+ 
+                 "description": "原料：鲢鱼，剁椒",
+ 
+                 "status": 1,
+ 
+                 "updateTime": [
+ 
+                     2022,
+ 
+                     6,
+ 
+                     10,
+ 
+                     10,
+ 
+                     28,
+ 
+                     54
+ 
+                 ],
+ 
+                 "categoryName": "特色蒸菜",
+ 
+                 "flavors": []
+ 
+             }
+ 
+         ]
+ 
+     }
+ 
  }
 
 ## Assistant
@@ -21259,12 +21765,18 @@ POST返回：{
      "data": null 
  } 
  Navicat的dish：71	Day3修改测试菜品	24	22.00	 `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png` 	给查询详情和修改功能做测试	1	2026-05-17 14:15:42	2026-05-17 14:15:42	1	1 
- 后端：2026-05-17 14:15:42.417  INFO 28596 --- [nio-8080-exec-2] com.sky.aspect.AutoFillAspect            : 开始进行公共字段自动填充... 
- 2026-05-17 14:15:42.777 DEBUG 28596 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==>  Preparing: insert into dish (name, category_id, price, image, description, status, create_time, update_time, create_user, update_user) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?) 
- 2026-05-17 14:15:42.942 DEBUG 28596 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==> Parameters: Day3修改测试菜品(String), 24(Long), 22.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png(String),`  给查询详情和修改功能做测试(String), 1(Integer), 2026-05-17T14:15:42.419496800(LocalDateTime), 2026-05-17T14:15:42.419496800(LocalDateTime), 1(Long), 1(Long) 
- 2026-05-17 14:15:42.947 DEBUG 28596 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : <==    Updates: 1 
- 2026-05-17 14:15:43.016 DEBUG 28596 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==>  Preparing: insert into dish_flavor (dish_id, name, value) values (?, ?, ?) , (?, ?, ?) 
- 2026-05-17 14:15:43.016 DEBUG 28596 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==> Parameters: 71(Long), 辣度(String), ["不辣","微辣"](String), 71(Long), 温度(String), ["热","常温"](String) 
+ 后端：2026-05-17 14:15:42.417  INFO 28596 --- [nio-8080-exec-2] com.sky.aspect.AutoFillAspect            : 开始进行公共字段自动填充...
+ 
+ 2026-05-17 14:15:42.777 DEBUG 28596 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==>  Preparing: insert into dish (name, category_id, price, image, description, status, create_time, update_time, create_user, update_user) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ 
+ 2026-05-17 14:15:42.942 DEBUG 28596 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : ==> Parameters: Day3修改测试菜品(String), 24(Long), 22.00(BigDecimal), `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png(String),`  给查询详情和修改功能做测试(String), 1(Integer), 2026-05-17T14:15:42.419496800(LocalDateTime), 2026-05-17T14:15:42.419496800(LocalDateTime), 1(Long), 1(Long)
+ 
+ 2026-05-17 14:15:42.947 DEBUG 28596 --- [nio-8080-exec-2] com.sky.mapper.DishMapper.insert         : <==    Updates: 1
+ 
+ 2026-05-17 14:15:43.016 DEBUG 28596 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==>  Preparing: insert into dish_flavor (dish_id, name, value) values (?, ?, ?) , (?, ?, ?)
+ 
+ 2026-05-17 14:15:43.016 DEBUG 28596 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : ==> Parameters: 71(Long), 辣度(String), ["不辣","微辣"](String), 71(Long), 温度(String), ["热","常温"](String)
+ 
  2026-05-17 14:15:43.019 DEBUG 28596 --- [nio-8080-exec-2] c.s.mapper.DishFlavorMapper.insertBatch  : <==    Updates: 2
 
 ## Assistant
@@ -21321,41 +21833,76 @@ POST返回：{
 你先发 `GET /admin/dish/71` 的返回结果给我。
 
 ## User
-GET返回：{ 
-     "code": 1, 
-     "msg": null, 
-     "data": { 
-         "id": 71, 
-         "name": "Day3修改测试菜品", 
-         "categoryId": 24, 
-         "price": 22.00, 
-         "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png` ", 
-         "description": "给查询详情和修改功能做测试", 
-         "status": 1, 
-         "updateTime": [ 
-             2026, 
-             5, 
-             17, 
-             14, 
-             15, 
-             42 
-         ], 
-         "categoryName": "Day3测试分类-已修改", 
-         "flavors": [ 
-             { 
-                 "id": 106, 
-                 "dishId": 71, 
-                 "name": "辣度", 
-                 "value": "[\"不辣\",\"微辣\"]" 
-             }, 
-             { 
-                 "id": 107, 
-                 "dishId": 71, 
-                 "name": "温度", 
-                 "value": "[\"热\",\"常温\"]" 
-             } 
-         ] 
-     } 
+GET返回：{
+ 
+     "code": 1,
+ 
+     "msg": null,
+ 
+     "data": {
+ 
+         "id": 71,
+ 
+         "name": "Day3修改测试菜品",
+ 
+         "categoryId": 24,
+ 
+         "price": 22.00,
+ 
+         "image": " `https://sky-itcast.oss-cn-beijing.aliyuncs.com/3613d38e-5614-41c2-90ed-ff175bf50716.png` ",
+ 
+         "description": "给查询详情和修改功能做测试",
+ 
+         "status": 1,
+ 
+         "updateTime": [
+ 
+             2026,
+ 
+             5,
+ 
+             17,
+ 
+             14,
+ 
+             15,
+ 
+             42
+ 
+         ],
+ 
+         "categoryName": "Day3测试分类-已修改",
+ 
+         "flavors": [
+ 
+             {
+ 
+                 "id": 106,
+ 
+                 "dishId": 71,
+ 
+                 "name": "辣度",
+ 
+                 "value": "[\"不辣\",\"微辣\"]"
+ 
+             },
+ 
+             {
+ 
+                 "id": 107,
+ 
+                 "dishId": 71,
+ 
+                 "name": "温度",
+ 
+                 "value": "[\"热\",\"常温\"]"
+ 
+             }
+ 
+         ]
+ 
+     }
+ 
  }
 
 ## Assistant
